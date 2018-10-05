@@ -1,13 +1,16 @@
-`Welcome to the Code Formatting App's Documentation page!`
+_Welcome to the Code Formatting App's Documentation page!_
 
 ### How is the project setup first time?
 Here's step by step instruction,
+1. Create console app,
 
     dotnet new console -n CodeFormatter
 
+2. Rename to something relevant,
+
     Move-Item Program.cs CodeFmt.cs
 
-Add `CommandLineParser` Library,
+3. Add `CommandLineParser` Library,
 
     dotnet add package CommandLineParser
       Writing C:\Users\Atiq\AppData\Local\Temp\tmp980F.tmp
@@ -17,17 +20,17 @@ Add `CommandLineParser` Library,
     info : Package 'CommandLineParser' is compatible with all the specified frameworks in project 'D:\git_ws\CodeFormatter\CodeFormatter\CodeFormatter.csproj'.
     info : PackageReference for package 'CommandLineParser' version '2.3.65' added to file 'D:\git_ws\CodeFormatter\CodeFormatter\CodeFormatter.csproj'.
 
-I add some code to `CodeFmt.cs`. I modify the namespace name to `ConsoleApp` and class name to `CodeFormatter`.
+4. I add some code to `CodeFmt.cs`. I modify the namespace name to `ConsoleApp` and class name to `CodeFormatter`.
 I add `Util.cs`
 
-I build and run the app,
+5. I build and run the app,
 
     $ dotnet run -- --replaceTabs
     Replacing tabs..
 
 That's the start!
 
-### How to run?
+### How to open using VS/run?
 Change dir,
 
     pushd D:\git_ws\CodeFormatter\CodeFormatter
@@ -40,9 +43,11 @@ If we open using vs using following command,
 
     start devenv .
 
-It gives us,
+It gives us when I try to run the project,
 
     An unhandled exception of type 'System.IO.FileNotFoundException' occurred in Unknown Module.
     Could not load file or assembly 'System.Runtime, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' or one of its dependencies. The system cannot find the file specified. occurred
+
+Hence, opening using project file or an msbuild command work better!
 
 We run dotnet commands.
