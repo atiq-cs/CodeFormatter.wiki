@@ -26,4 +26,24 @@ I build and run the app,
     Verbose output enabled. Current Arguments: -v True
     Quick Start Example! App is in Verbose mode!
 
-That's the start
+That's the start!
+
+### How to run?
+Change dir,
+
+    pushd D:\git_ws\CodeFormatter\CodeFormatter
+
+Open using VS,
+
+    .\CodeFormatter.csproj
+
+If we open using vs using following command,
+
+    start devenv .
+
+It gives us,
+
+    An unhandled exception of type 'System.IO.FileNotFoundException' occurred in Unknown Module.
+    Could not load file or assembly 'System.Runtime, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' or one of its dependencies. The system cannot find the file specified. occurred
+
+We run dotnet commands.
