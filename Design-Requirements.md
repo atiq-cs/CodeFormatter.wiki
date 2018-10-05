@@ -3,7 +3,7 @@ It is a Code Formatting Application with limited features.
 
 This is high priority task right now,
 
-    $ CodePrettifer --tabReplace
+    $ CodePrettifer --tabReplace --path D:\Code\MyCoolApp
 
 Then priority task is to,
 **implement comment style correction/consistency**
