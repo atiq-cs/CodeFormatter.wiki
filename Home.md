@@ -22,9 +22,8 @@ I add `Util.cs`
 
 I build and run the app,
 
-    dotnet run -- --verbose
-    Verbose output enabled. Current Arguments: -v True
-    Quick Start Example! App is in Verbose mode!
+    $ dotnet run -- --replaceTabs
+    Replacing tabs..
 
 That's the start!
 
