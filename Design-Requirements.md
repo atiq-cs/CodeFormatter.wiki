@@ -6,6 +6,8 @@ Following actions should be supported,
  - Indentation Fix (both inside/outside comment)
  - Comment style fixing
 
+Before running "Indentation Fix", tab replacement should be run.
+
 Following is currently supported,
 
  - Tab replacement (supports simulation or `noop`as well)
