@@ -42,11 +42,11 @@ Following is currently supported,
 
 Tab replace example,
 
-    $ CodePrettifer --tabReplace --path D:\Code\MyCoolApp
+    $ CodeFormatter --tabReplace --path D:\Code\MyCoolApp
 
 Next tasks right now,
 
-    $ CodePrettifer --tabReplace --path D:\Code\MyCoolApp
+    $ CodeFormatter --tabReplace --path D:\Code\MyCoolApp
 
 Then priority task is to,
 **implement comment style correction/consistency**
@@ -57,7 +57,6 @@ Indentation,
 - know indentation settings (outside of comment/comment blocks**)
  if more than 2 spaces is indentation replace those with 2 spaces
 
-Features
-- backup files when specified in CLA
+In addition to above, following should be supported,
 
-Run Example, 
+- backup files when specified in CLA
