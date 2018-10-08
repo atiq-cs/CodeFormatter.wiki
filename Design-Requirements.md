@@ -42,11 +42,11 @@ Following is currently supported,
 
 Tab replace example,
 
-    $ CodeFormatter --tabReplace --path D:\Code\MyCoolApp
+    $ CodeFormatter --replaceTabs --path D:\Code\MyCoolApp
 
 Next tasks right now,
 
-    $ CodeFormatter --tabReplace --path D:\Code\MyCoolApp
+    $ CodeFormatter --replaceTabs --path D:\Code\MyCoolApp
 
 Then priority task is to,
 **implement comment style correction/consistency**
@@ -60,3 +60,5 @@ Indentation,
 In addition to above, following should be supported,
 
 - backup files when specified in CLA
+
+Simulation might not show situations where file is in use or an IO exception for write access.
