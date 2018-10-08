@@ -48,9 +48,8 @@ Next tasks right now,
 
     $ CodeFormatter --replaceTabs --path D:\Code\MyCoolApp
 
-Then priority task is to,
-**implement comment style correction/consistency**
-- it probably does not depend on indentation
+Then priority task is to, **implement comment style correction/consistency**.
+Run this after running tab replacement and indentation fix.
 
 Indentation,
 - if indentation's tab replace with 2 spaces
