@@ -1,20 +1,18 @@
 # Introduction
-It is a Code Formatting Application with limited features.
+It is a Code Formatting Application with limited features. One of the major goals of the application is to help automation.
 
-Following actions should be supported,
+When application is launch it runs with default settings. More on default settings below.
 
- - Indentation Fix (both inside/outside comment)
- - Comment style fixing
+It does following,
+ - Checks if tab exists in current source file. If it does then Tab replacement is performed.
+ - If indentation found in the source does not match with indentation settings provided (both inside/outside comment) then it fixes indentation.
+ - Apply comment style fix if it's required
 
-Before running "Indentation Fix", tab replacement should be run.
-
-Following is currently supported,
-
- - Tab replacement (supports simulation or `noop`as well)
+It supports simulation or `noop`.
 
 `no op` example,
 
-    $ dotnet run -- --replaceTabs --path D:\Code\MyApp --simulate
+    $ dotnet run -- --path D:\Code\MyApp --simulate
     Selected Action: replacing tabs (simulated)
     Processing Directory: D:\Code\MyApp, File list:
      [Ignored] .git
@@ -40,18 +38,22 @@ Following is currently supported,
     Following source files covered:
      .cpp, .cs, .java, .c
 
-Tab replace example,
+We can skip tab replacement or indentation fix when we are running it on large number of files and we know for sure that they don't have tabs or a different indentation settings.
 
-    $ CodeFormatter --replaceTabs --path D:\Code\MyCoolApp
+If we want to run it without tab replacement, command line would look like,
 
-Next tasks right now,
+    $ CodeFormatter --NoTabReplace --path D:\Code\MyCoolApp
 
-    $ CodeFormatter --replaceTabs --path D:\Code\MyCoolApp
+Similarly if we want to omit indentation fix,
+
+    $ CodeFormatter --NoIndent --path D:\Code\MyCoolApp
 
 Then priority task is to, **implement comment style correction/consistency**.
-Run this after running tab replacement and indentation fix.
 
-Indentation,
+## More details on actions
+### Indentation
+Key points to note,
+
 - if indentation's tab replace with 2 spaces
 - know indentation settings (outside of comment/comment blocks**)
  if more than 2 spaces is indentation replace those with 2 spaces
@@ -60,4 +62,11 @@ In addition to above, following should be supported,
 
 - backup files when specified in CLA
 
+## Simulation
 Simulation might not show situations where file is in use or an IO exception for write access.
+
+## Default Settings
+### Tab Replace
+Replaces tabs with by default with 2 spaces.
+### Indent Fix
+Replaces indentation (of n spaces) by default with 2 spaces.
