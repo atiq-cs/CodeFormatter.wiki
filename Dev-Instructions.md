@@ -4,11 +4,14 @@ _Welcome to the Code Formatting App's Developer Documentation page!_
 Here's step by step instruction,
 1. Create console app,
 ```
+New-Item D:\Code\CodeFormatter -Type Directory
+pushd D:\Code\CodeFormatter
 dotnet new console -n CodeFormatter
 ```
 
 2. Rename to something relevant,
 ```
+Set-Location CodeFormatter
 Move-Item Program.cs CodeFmt.cs
 ```
 3. Add `CommandLineParser` Library,
