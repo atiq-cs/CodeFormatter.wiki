@@ -12,6 +12,7 @@ Here's step by step instruction,
 
 3. Add `CommandLineParser` Library,
 
+
     dotnet add package CommandLineParser
       Writing C:\Users\Atiq\AppData\Local\Temp\tmp980F.tmp
     info : Adding PackageReference for package 'CommandLineParser' into project 'D:\git_ws\CodeFormatter\CodeFormatter\CodeFormatter.csproj'.
@@ -21,7 +22,6 @@ Here's step by step instruction,
     info : PackageReference for package 'CommandLineParser' version '2.3.65' added to file 'D:\git_ws\CodeFormatter\CodeFormatter\CodeFormatter.csproj'.
 
 4. I add some code to `CodeFmt.cs`. I modify the namespace name to `ConsoleApp` and class name to `CodeFormatter`.
-I add `Util.cs`
 
 5. I build and run the app,
 
