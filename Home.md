@@ -12,3 +12,5 @@ Batch operation on a directory,
 Or simulate,
 
     dotnet run -- --simulate --path D:\Code\codeforces
+
+Some run examples can be found at, [design doc](https://github.com/atiq-cs/CodeFormatter/wiki/Design-Requirements)
