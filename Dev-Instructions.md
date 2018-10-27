@@ -25,10 +25,10 @@ info : PackageReference for package 'CommandLineParser' version '2.3.65' added t
 4. I add some code to `CodeFmt.cs`. I modify the namespace name to `ConsoleApp` and class name to `CodeFormatter`.
 
 5. I build and run the app,
-
-    $ dotnet run -- --replaceTabs
-    Replacing tabs..
-
+```
+$ dotnet run -- --replaceTabs
+Replacing tabs..
+```
 That's the start!
 
 ### How to open using VS/run?
