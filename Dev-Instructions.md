@@ -3,13 +3,14 @@ _Welcome to the Code Formatting App's Developer Documentation page!_
 ### How to setup the project first time for development?
 Here's step by step instruction,
 1. Create console app,
-
-    dotnet new console -n CodeFormatter
+```
+dotnet new console -n CodeFormatter
+```
 
 2. Rename to something relevant,
-
-    Move-Item Program.cs CodeFmt.cs
-
+```
+Move-Item Program.cs CodeFmt.cs
+```
 3. Add `CommandLineParser` Library,
 ```
 dotnet add package CommandLineParser
