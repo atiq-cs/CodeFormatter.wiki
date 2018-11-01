@@ -38,7 +38,7 @@ It supports simulation or `noop`.
     Following source files covered:
      .cpp, .cs, .java, .c
 
-We can skip tab replacement or indentation fix when we are running it on large number of files and we know for sure that they don't have tabs or a different indentation settings.
+We can skip tab replacement or indentation fix when we are running it on large number of files (for performance reason) and we know for sure that they don't have tabs or a different indentation settings.
 
 If we want to run it without tab replacement, command line would look like,
 
