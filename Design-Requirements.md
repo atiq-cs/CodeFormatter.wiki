@@ -38,7 +38,7 @@ It supports simulation or `noop`.
     Following source files covered:
      .cpp, .cs, .java, .c
 
-We can skip tab replacement or indentation fix when we are running it on large number of files (for performance reason) and we know for sure that they don't have tabs or a different indentation settings.
+We can skip tab replacement or indentation fix when we are running it on large number of files and we know for sure that they don't have tabs or a different indentation settings.
 
 If we want to run it without tab replacement, command line would look like,
 
@@ -48,7 +48,7 @@ Similarly if we want to omit indentation fix,
 
     $ CodeFormatter --NoIndent --path D:\Code\MyCoolApp
 
-Then priority task is to, **implement comment style correction/consistency**.
+In summary, we want to perform mentioned steps above, by default. However, we support specifying no tab replace and no indent for performance reasons.
 
 ## More details on actions
 ### Indentation
